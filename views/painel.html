@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renda Clara - Painel Financeiro</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="/">Renda Clara</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/servicos">Serviços</a>
+      <a href="/painel" class="ativo">Painel Financeiro</a>
+      <a href="/localizacao">Localização</a>
+      <a href="/contato">Fale Conosco</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Painel Financeiro</h1>
+
+    <!-- Três cards: entradas, despesas e saldo -->
+    <div class="resumo">
+      <div class="card">
+        <div class="titulo">ENTRADAS</div>
+        <div class="valor entrada" id="total-entradas">R$ 0,00</div>
+      </div>
+      <div class="card">
+        <div class="titulo">DESPESAS</div>
+        <div class="valor despesa" id="total-despesas">R$ 0,00</div>
+      </div>
+      <div class="card">
+        <div class="titulo">SALDO</div>
+        <div class="valor saldo" id="total-saldo">R$ 0,00</div>
+      </div>
+    </div>
+
+    <!-- Cadastro de movimentação -->
+    <section class="card">
+      <h2>Nova movimentação</h2>
+      <form id="form-movimentacao">
+        <label for="mov-descricao">Descrição</label>
+        <input type="text" id="mov-descricao" required>
+
+        <label for="mov-valor">Valor</label>
+        <input type="number" id="mov-valor" step="0.01" min="0.01" required>
+
+        <label for="mov-tipo">Tipo</label>
+        <select id="mov-tipo">
+          <option value="receita">Receita</option>
+          <option value="despesa">Despesa</option>
+        </select>
+
+        <label for="mov-data">Data</label>
+        <input type="date" id="mov-data" required>
+
+        <button class="botao" type="submit">Cadastrar movimentação</button>
+        <div id="msg-movimentacao" class="mensagem"></div>
+      </form>
+    </section>
+
+    <!-- Tabela de movimentações -->
+    <section class="card">
+      <h2>Movimentações</h2>
+      <div class="tabela-box">
+        <table>
+          <thead>
+            <tr><th>Descrição</th><th>Tipo</th><th>Valor</th><th>Data</th><th></th></tr>
+          </thead>
+          <tbody id="tabela-movimentacoes"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Parcelas -->
+    <section class="card">
+      <h2>Parcelas</h2>
+      <form id="form-parcela">
+        <label for="par-descricao">Descrição</label>
+        <input type="text" id="par-descricao" required>
+
+        <label for="par-valor">Valor da parcela</label>
+        <input type="number" id="par-valor" step="0.01" min="0.01" required>
+
+        <label for="par-quantidade">Quantidade de parcelas</label>
+        <input type="number" id="par-quantidade" min="1" required>
+
+        <label for="par-vencimento">Data de vencimento</label>
+        <input type="date" id="par-vencimento" required>
+
+        <button class="botao" type="submit">Cadastrar parcela</button>
+        <div id="msg-parcela" class="mensagem"></div>
+      </form>
+
+      <h3>Parcelas cadastradas</h3>
+      <div class="tabela-box">
+        <table>
+          <thead>
+            <tr><th>Descrição</th><th>Valor</th><th>Parcelas</th><th>Vencimento</th></tr>
+          </thead>
+          <tbody id="tabela-parcelas"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <p><a class="botao" href="/banco">Ver dados salvos no banco de dados</a></p>
+  </main>
+
+  <footer>Renda Clara — Projeto de Extensão Web Standards — Engenharia de Software — ENIAC — 2026</footer>
+  <script src="/js/script.js"></script>
+</body>
+</html>

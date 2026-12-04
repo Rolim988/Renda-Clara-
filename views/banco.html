@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renda Clara - Banco de Dados</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="/">Renda Clara</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/servicos">Serviços</a>
+      <a href="/painel">Painel Financeiro</a>
+      <a href="/localizacao">Localização</a>
+      <a href="/contato">Fale Conosco</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Dados salvos no banco (SQLite)</h1>
+    <p>Esta página lê direto do arquivo <b>database/renda_clara.db</b>. Atualize (F5) para ver novos registros.</p>
+
+    <section class="card"><h2>Tabela movimentacao</h2><div class="tabela-box" id="banco-movimentacao"></div></section>
+    <section class="card"><h2>Tabela parcela</h2><div class="tabela-box" id="banco-parcela"></div></section>
+    <section class="card"><h2>Tabela contato</h2><div class="tabela-box" id="banco-contato"></div></section>
+    <section class="card"><h2>Tabela usuario</h2><div class="tabela-box" id="banco-usuario"></div></section>
+
+    <p><a class="botao" href="/painel">Voltar ao Painel</a></p>
+  </main>
+
+  <footer>Renda Clara — Projeto de Extensão Web Standards — Engenharia de Software — ENIAC — 2026</footer>
+  <script src="/js/script.js"></script>
+</body>
+</html>

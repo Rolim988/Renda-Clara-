@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renda Clara - Fale Conosco</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="/">Renda Clara</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/servicos">Serviços</a>
+      <a href="/painel">Painel Financeiro</a>
+      <a href="/localizacao">Localização</a>
+      <a href="/contato" class="ativo">Fale Conosco</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Fale Conosco</h1>
+    <section class="card">
+      <p>Dúvidas ou sugestões? Envie sua mensagem.</p>
+      <form id="form-contato">
+        <label for="con-nome">Nome</label>
+        <input type="text" id="con-nome" required>
+
+        <label for="con-email">E-mail</label>
+        <input type="email" id="con-email" required>
+
+        <label for="con-mensagem">Mensagem</label>
+        <textarea id="con-mensagem" rows="5" required></textarea>
+
+        <button class="botao" type="submit">Enviar mensagem</button>
+        <div id="msg-contato" class="mensagem"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>Renda Clara — Projeto de Extensão Web Standards — Engenharia de Software — ENIAC — 2026</footer>
+  <script src="/js/script.js"></script>
+</body>
+</html>
